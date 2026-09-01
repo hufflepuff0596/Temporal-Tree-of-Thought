@@ -127,9 +127,10 @@ python test_lvb.py \
 If you find this work useful, please cite:
 
 ```bibtex
-@inproceedings{huang2026temporal,
-  title     = {Temporal Tree of Thought: Reasoning-Guided Visual Cue Search for Long-Video Understanding},
-  author    = {Huang, Ziling and Satoh, Shin'ichi},
-  year      = {2026}
+@misc{huang2026temporaltreethoughtreasoningguided,
+      title={Temporal Tree of Thought: Reasoning-Guided Visual Cue Search for Long-Video Understanding}, 
+      author={Ziling Huang and Shin'ichi Satoh},
+      year={2026},
+      url={https://arxiv.org/abs/2608.27871}, 
 }
 ```
